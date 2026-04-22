@@ -1,0 +1,35 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="xFo|g}|o?oIfL$R;q+cg">mySprite</variable><variable type="KIND_SpriteKind" id="rET$)NZw*B@%b^E0rTlM">Player</variable><variable type="KIND_SpriteKind" id="v^FYak*}PBAWA!d@VyaY">Projectile</variable><variable type="KIND_SpriteKind" id="]9{jaEUV`E1HF5v|8AA!">Food</variable><variable type="KIND_SpriteKind" id="{sb?7O5C[,}c83snd3AM">Enemy</variable></variables><block type="pxt-on-start" id="J@oa/|nE1p$~{QzIj%,K" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="-7EBac[AzQ_26TK9lk;:"><field name="VAR" id="xFo|g}|o?oIfL$R;q+cg">mySprite</field><value name="VALUE"><shadow type="math_number" id=";vuWuPPRX190KZ@B$?Hs"><field name="NUM">0</field></shadow><block type="spritescreate" id="[XPnz^@TQ7x[,A+7-uJG"><value name="img"><shadow type="screen_image_picker" id="YnQJPSo`sVno]cM{vA=S" disabled-reasons="pxt_automatic_disabled"><field name="img">img`
+f f f f f f f f f f f f f f f f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 f f f f f f f f f f 7 7 f 
+f 7 7 f . . . . . . . . f 7 7 f 
+f 7 7 f . f f f f f f . f 7 7 f 
+f 7 7 f . f 9 9 9 9 f . f 7 7 f 
+f 7 7 f . f 9 f f 9 f . f 7 7 f 
+f 7 7 f . f 9 f f 9 f . f 7 7 f 
+f 7 7 f . f 9 9 9 9 f . f 7 7 f 
+f 7 7 f . f f f f f f . f 7 7 f 
+f 7 7 f . . . . . . . . f 7 7 f 
+f 7 7 f f f f f f f f f f 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f f f f f f f f f f f f f f f f 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow><block type="background_image_picker" id="`kbwVzJ@BiXEWpHfMKwd"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . f . . . . . . . . . . . 
+. . . f 9 f . . . . . . . . . . 
+. f . f 9 f . . . . . . . . . . 
+. f f f 9 f f f f f f f . . . . 
+f f 7 f 9 9 9 9 9 9 f f f f f . 
+f 7 7 f f f f f f f f 7 7 7 7 f 
+f 7 7 7 f 7 7 7 f 7 7 7 7 7 7 f 
+f f 7 7 f 7 7 7 f 7 7 7 7 7 7 f 
+. f f f f 7 7 7 f 7 7 f f f f . 
+. . . . . f f f f f f . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></block></value><value name="kind"><shadow type="spritekind" id="@nq5w*{6sie9/s9:}Q3."><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="spritesetpos" id="gcqwLZLU7kq;i~wfbt%n"><value name="sprite"><block type="variables_get" id="Kfv(z9qU*(,}G(`E(o7["><field name="VAR" id="xFo|g}|o?oIfL$R;q+cg">mySprite</field></block></value><value name="x"><shadow type="positionPicker" id="IL*eF0Ls!B!*7!/C~tPc"><field name="index">25</field></shadow></value><value name="y"><shadow type="positionPicker" id="9$-NcHI.t]*v8^=_k`d%"><field name="index">103</field></shadow></value><next><block type="hudSetLife" id="ccZ$ZKu5Ss})k6-7q5tN"><value name="value"><shadow type="math_number" id="hmP9-L/sWaZ%ZXq--elp"><field name="NUM">1</field></shadow></value><next><block type="set_current_tilemap" id="hn6GegBhc=?AzGZs{9s?"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="vQ{TQ(BxXI)Y5q{5v3%~"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value></block></next></block></next></block></next></block></statement></block><block type="keyonevent" id="5*dY=`1TWPsqp$C[^,IC" x="0" y="329"><field name="button">controller.up</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="game_control_sprite" id="Dg$~OXP^/.ZfP/eE)PwD"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="*:WR^LK95DFDKx[%@i*;"><field name="VAR" id="xFo|g}|o?oIfL$R;q+cg">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="(_YLt5S%vhOA[UsW1+c7"><field name="speed">0</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="loU_l3NXi[Ii]2ZXqUuy"><field name="speed">49</field></shadow></value></block></statement></block></xml>
